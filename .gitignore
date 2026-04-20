@@ -1,0 +1,156 @@
+##################################################
+# 🔷 .NET / C#
+##################################################
+
+# Build folders
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Visual Studio
+.vs/
+*.vsp
+*.vspx
+*.sap
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+##################################################
+# 🔷 NuGet
+##################################################
+
+# Packages
+*.nupkg
+*.snupkg
+packages/
+.nuget/packages/
+
+# NuGet config (optionnel si sensible)
+# NuGet.Config
+
+##################################################
+# 🔷 Build / Publish
+##################################################
+
+publish/
+dist/
+artifacts/
+
+##################################################
+# 🔷 Test / Coverage
+##################################################
+
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+##################################################
+# 🔷 OS Files
+##################################################
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+##################################################
+# 🔷 Docker
+##################################################
+
+# Docker overrides / local configs
+docker-compose.override.yml
+docker-compose.*.local.yml
+
+# Docker volumes / data
+docker-data/
+*.tar
+
+##################################################
+# 🔷 Environment variables (CRITIQUE)
+##################################################
+
+.env
+.env.*
+*.env
+
+##################################################
+# 🔷 Node.js (si frontend microservices)
+##################################################
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+##################################################
+# 🔷 Logs & temp
+##################################################
+
+tmp/
+temp/
+*.tmp
+
+##################################################
+# 🔷 Security / Secrets
+##################################################
+
+*.pfx
+*.key
+*.pem
+*.crt
+secrets.json
+
+##################################################
+# 🔷 Database / local storage
+##################################################
+
+*.db
+*.sqlite
+*.sqlite3
+
+##################################################
+# 🔷 Kubernetes / DevOps
+##################################################
+
+*.kubeconfig
+kubeconfig*
+*.tfstate
+*.tfstate.backup
+
+##################################################
+# 🔷 IDE / Misc
+##################################################
+
+*.swp
+*.bak
+*.orig
+
+##################################################
+# 🔷 Large files (optionnel si pas Git LFS)
+##################################################
+
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mp3
+*.pdf

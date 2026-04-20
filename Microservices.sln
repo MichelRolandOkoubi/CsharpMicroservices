@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contracts", "Contracts\Contracts.csproj", "{F9BF5EAC-8691-4DCD-B26C-0B1350690365}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserService", "UserService\UserService.csproj", "{F8C80E2C-6ABD-4C65-9D20-B8B7563AD096}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService", "PaymentService\PaymentService.csproj", "{7CBD21B2-CBF9-4C9F-AAA6-3A0B423BB0E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9BF5EAC-8691-4DCD-B26C-0B1350690365}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9BF5EAC-8691-4DCD-B26C-0B1350690365}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9BF5EAC-8691-4DCD-B26C-0B1350690365}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9BF5EAC-8691-4DCD-B26C-0B1350690365}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8C80E2C-6ABD-4C65-9D20-B8B7563AD096}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8C80E2C-6ABD-4C65-9D20-B8B7563AD096}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8C80E2C-6ABD-4C65-9D20-B8B7563AD096}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8C80E2C-6ABD-4C65-9D20-B8B7563AD096}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CBD21B2-CBF9-4C9F-AAA6-3A0B423BB0E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CBD21B2-CBF9-4C9F-AAA6-3A0B423BB0E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CBD21B2-CBF9-4C9F-AAA6-3A0B423BB0E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CBD21B2-CBF9-4C9F-AAA6-3A0B423BB0E8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,30 @@
+# Walkthrough - Project 2: Microservices
+
+I have successfully completed the second project of your C# expertise roadmap: a **Distributed Microservices Solution** with asynchronous messaging.
+
+## Key Features Implemented
+- **UserService**: Manages users and publishes [UserCreated](file:///d:/DEVS/ANTIGRAVITY/SOFTWARE%20ENGINEER/C%23/Microservices/Contracts/UserCreated.cs#3-9) events.
+- **PaymentService**: Listens for user events and automatically initializes wallets with a welcome bonus.
+- **MassTransit & RabbitMQ**: Implemented a robust messaging infrastructure using the industry-standard MassTransit library.
+- **Shared Contracts**: A dedicated library for event definitions, ensuring type safety across services.
+- **Docker Compose**: Pre-configured setup for spinning up RabbitMQ.
+
+## Architecture & Communication Flow
+1. **User created** in `UserService` (via REST API).
+2. `UserService` publishes a [UserCreated](file:///d:/DEVS/ANTIGRAVITY/SOFTWARE%20ENGINEER/C%23/Microservices/Contracts/UserCreated.cs#3-9) message to **RabbitMQ**.
+3. `PaymentService` consumes the message.
+4. `PaymentService` creates a **Wallet** for the new user automatically.
+
+## Verification
+- **Build**: The entire solution (`Microservices.sln`) builds successfully.
+- **Database**: Migrations are ready for both services (SQLite).
+- **Messaging**: Configured with automatic endpoint mapping and retry policies.
+
+## How to Run
+1. Start RabbitMQ: `docker-compose up -d`.
+2. Run `UserService` and `PaymentService`.
+3. Create a user: `POST /api/users`.
+4. Verify wallet creation: `GET /api/wallets/{userId}`.
+
+## Next Steps
+The final stage of your expertise roadmap will focus on **High Performance** and advanced optimizations (Redis, Load Balancing, Span<T>).
