@@ -1,4 +1,4 @@
-# Project 2: Microservices Solution
+# Microservices Solution
 
 A distributed system demonstrating event-driven architecture and asynchronous inter-service communication.
 
